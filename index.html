@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AALK Fitness</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0a0a0a;
+      color: #e0e0e0;
+      line-height: 1.7;
+      padding: 0 16px 60px;
+    }
+    header {
+      background: #141414;
+      border-bottom: 2px solid #c6ff00;
+      padding: 28px 24px;
+      margin: 0 -16px 40px;
+      text-align: center;
+    }
+    header img {
+      width: 80px;
+      height: 80px;
+      border-radius: 18px;
+      margin-bottom: 14px;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    header h1 {
+      font-size: 1.6rem;
+      font-weight: 900;
+      color: #c6ff00;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    header p {
+      color: #888;
+      font-size: 0.9rem;
+      margin-top: 6px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    h2 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #c6ff00;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin: 36px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #2a2a2a;
+    }
+    p { margin-bottom: 12px; color: #ccc; }
+    ul {
+      margin: 8px 0 14px 20px;
+      color: #ccc;
+    }
+    ul li { margin-bottom: 6px; }
+    .badge {
+      display: inline-block;
+      background: #1e1e1e;
+      border: 1px solid #2a2a2a;
+      border-radius: 6px;
+      padding: 3px 10px;
+      font-size: 0.8rem;
+      color: #888;
+      margin-right: 6px;
+      margin-bottom: 6px;
+    }
+    .highlight {
+      background: #141414;
+      border-left: 3px solid #c6ff00;
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      margin: 16px 0;
+      color: #ccc;
+    }
+    .updated {
+      text-align: center;
+      color: #555;
+      font-size: 0.85rem;
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid #1e1e1e;
+    }
+    a { color: #c6ff00; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 0.9rem;
+    }
+    th {
+      background: #1a1a1a;
+      color: #c6ff00;
+      text-align: left;
+      padding: 10px 14px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    td {
+      padding: 10px 14px;
+      border-bottom: 1px solid #1e1e1e;
+      color: #bbb;
+      vertical-align: top;
+    }
+    tr:last-child td { border-bottom: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AALK Fitness</h1>
+    <p>Privacy Policy</p>
+  </header>
+
+  <div class="container">
+
+    <div class="highlight">
+      <strong>Sintesi:</strong> AALK Fitness non raccoglie, non trasmette e non condivide i tuoi dati personali con noi o con terze parti. Tutti i dati rimangono sul tuo dispositivo. L'unica comunicazione esterna avviene con le API di Google Gemini, usando esclusivamente la chiave API che tu stesso fornisci.
+    </div>
+
+    <h2>1. Titolare del trattamento</h2>
+    <p>
+      AALK Fitness<br>
+      Email: <a href="mailto:aalkfitness@gmail.com">aalkfitness@gmail.com</a>
+    </p>
+
+    <h2>2. Dati raccolti e trattati</h2>
+    <p>L'app raccoglie esclusivamente i dati che inserisci volontariamente durante la configurazione del tuo profilo:</p>
+    <table>
+      <tr>
+        <th>Dato</th>
+        <th>Finalità</th>
+        <th>Dove viene conservato</th>
+      </tr>
+      <tr>
+        <td>Nome, età, sesso, altezza, peso</td>
+        <td>Generare una scheda di allenamento personalizzata</td>
+        <td>Solo sul tuo dispositivo (SharedPreferences locale)</td>
+      </tr>
+      <tr>
+        <td>Livello fitness, obiettivo, attrezzatura</td>
+        <td>Personalizzare il programma di allenamento</td>
+        <td>Solo sul tuo dispositivo</td>
+      </tr>
+      <tr>
+        <td>Chiave API Google Gemini</td>
+        <td>Connettersi al servizio AI per generare la scheda</td>
+        <td>Solo sul tuo dispositivo, cifrata con AES-256 GCM</td>
+      </tr>
+      <tr>
+        <td>Sessioni di allenamento</td>
+        <td>Mostrare statistiche e progressi</td>
+        <td>Solo sul tuo dispositivo (database Room/SQLite locale)</td>
+      </tr>
+      <tr>
+        <td>PIN di sicurezza</td>
+        <td>Proteggere l'accesso alle impostazioni</td>
+        <td>Solo sul tuo dispositivo, cifrato con AES-256 GCM</td>
+      </tr>
+    </table>
+    <p><strong>Non esiste alcun server AALK Fitness.</strong> Non raccogliamo, non archiviamo e non accediamo a nessuno dei tuoi dati.</p>
+
+    <h2>3. Comunicazioni con servizi terzi</h2>
+    <p>L'unica comunicazione esterna avviene esclusivamente quando richiedi la generazione di una scheda di allenamento:</p>
+    <ul>
+      <li>I dati del tuo profilo (senza dati identificativi come il nome) vengono inviati alle API di <strong>Google Gemini</strong> usando la chiave API che hai inserito personalmente.</li>
+      <li>La chiave API è tua: la generi tu su <a href="https://aistudio.google.com" target="_blank" rel="noopener">Google AI Studio</a> e rimane sul tuo dispositivo.</li>
+      <li>Il trattamento dei dati da parte di Google è regolato dalla <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy di Google</a>.</li>
+    </ul>
+    <div class="highlight">
+      L'app non contiene pubblicità, non usa SDK di tracciamento, non invia analytics e non raccoglie dati di utilizzo.
+    </div>
+
+    <h2>4. Permessi Android richiesti</h2>
+    <table>
+      <tr>
+        <th>Permesso</th>
+        <th>Motivo</th>
+      </tr>
+      <tr>
+        <td><span class="badge">INTERNET</span></td>
+        <td>Necessario per le chiamate alle API Google Gemini</td>
+      </tr>
+      <tr>
+        <td><span class="badge">POST_NOTIFICATIONS</span></td>
+        <td>Inviare promemoria di allenamento programmati da te</td>
+      </tr>
+      <tr>
+        <td><span class="badge">SCHEDULE_EXACT_ALARM</span><span class="badge">USE_EXACT_ALARM</span></td>
+        <td>Impostare promemoria all'orario preciso scelto dall'utente</td>
+      </tr>
+      <tr>
+        <td><span class="badge">USE_BIOMETRIC</span><span class="badge">USE_FINGERPRINT</span></td>
+        <td>Sblocco opzionale delle impostazioni tramite impronta digitale</td>
+      </tr>
+      <tr>
+        <td><span class="badge">RECEIVE_BOOT_COMPLETED</span></td>
+        <td>Ripristinare i promemoria dopo il riavvio del dispositivo</td>
+      </tr>
+    </table>
+
+    <h2>5. Sicurezza dei dati</h2>
+    <p>I dati sensibili (chiave API e PIN) sono cifrati con <strong>AES-256 GCM</strong> tramite il sistema Android Keystore, che utilizza la sicurezza hardware del dispositivo quando disponibile. Nessun dato sensibile è conservato in chiaro.</p>
+
+    <h2>6. Dati dei minori</h2>
+    <p>AALK Fitness non è destinata a utenti di età inferiore ai 13 anni. Non raccogliamo consapevolmente dati di minori. Se sei un genitore e ritieni che tuo figlio abbia usato l'app, puoi eliminare tutti i dati disinstallando l'applicazione.</p>
+
+    <h2>7. Conservazione e cancellazione dei dati</h2>
+    <p>Tutti i dati sono conservati localmente sul tuo dispositivo. Puoi eliminarli in qualsiasi momento:</p>
+    <ul>
+      <li><strong>Cancellazione parziale:</strong> dalle Impostazioni dell'app puoi resettare la scheda e il profilo.</li>
+      <li><strong>Cancellazione completa:</strong> disinstalla l'app — tutti i dati vengono eliminati definitivamente dal dispositivo.</li>
+    </ul>
+
+    <h2>8. Modifiche alla Privacy Policy</h2>
+    <p>Eventuali aggiornamenti a questa policy saranno pubblicati su questa pagina con la data di aggiornamento. Per modifiche sostanziali, verrà inviata una notifica nell'app.</p>
+
+    <h2>9. Contatti</h2>
+    <p>Per qualsiasi domanda o richiesta relativa alla privacy:</p>
+    <p>📧 <a href="mailto:aalkfitness@gmail.com">aalkfitness@gmail.com</a></p>
+
+    <p class="updated">Ultimo aggiornamento: 29 maggio 2025 · AALK Fitness v1.0.0</p>
+
+  </div>
+</body>
+</html>
